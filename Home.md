@@ -1,1 +1,1 @@
-Welcome to the Digitech-2024-School-Project wiki!
+This wiki is for tracking progress and compiling work outside of the site itself.
