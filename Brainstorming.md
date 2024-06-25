@@ -35,7 +35,7 @@ I want to create a site that links with the project I'm making in Design. It's c
 24/6/24 Update: It can. 
 
  
-**What I need to consider while planning and working on the site **
+**What I need to consider while planning and working on the site**
 
 * Accessibility 
 
