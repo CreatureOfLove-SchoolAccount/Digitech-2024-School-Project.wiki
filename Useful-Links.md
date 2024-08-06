@@ -3,3 +3,5 @@
 [Computer Science Field Guide](https://www.csfieldguide.org.nz/en/)
 
 [W3Schools](https://www.w3schools.com/)
+
+[A Very, Very In-Depth Guide on CSS Grids](https://coderpad.io/blog/development/a-very-very-in-depth-guide-on-css-grid/)
